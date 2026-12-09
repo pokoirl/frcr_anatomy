@@ -1,5 +1,5 @@
 // offline: keep the app and its image packs on the phone; when online, refresh the app in the background
-const C = "frcrquiz-v1", IMG = "frcrquiz-img-v1";
+const C = "frcrquiz-v3", IMG = "frcrquiz-img-v1";
 const CORE = ["./", "./index.html", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 const PACKS = ["./img0.bin", "./img1.bin", "./img2.bin", "./img3.bin"];
 self.addEventListener("install", e => {
